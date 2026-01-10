@@ -6,6 +6,7 @@
 }
 body{
     height: 1080px;
+    background-color: rgb(12, 0, 36);
 }
 .container {
   width: 80vw;
@@ -22,7 +23,14 @@ body{
   z-index: 999;
   box-shadow: 0 0 10px black;
 }
+.logo img{
+    transition: all ease-in-out 0.2s;
 
+}
+.logo a:hover img{
+    filter: drop-shadow( 0 0 10px white);
+    transform: scale(1.08) rotate(10deg);
+}
 .head-main {
   display: flex;
   justify-content: space-between;
@@ -131,21 +139,23 @@ padding: 30px 0;
     gap: 24px 24px;
     padding-top: 50px;
 }
-.skill-box{
+
+div.skill-box{
     display: flex;
     justify-content: center;
     align-items: center;
     width: 30%;
     height: 150px;
-    background-color:rgb(0, 57, 65);
+    background-color:rgb(0, 57, 65) ;
     padding: 20px;
     border-radius: 10px;
     border: 2px solid rgb(0, 57, 65);
+    transition: all ease-in-out 0.3s;
 }
-.skill-box:hover{
+div.skill-box:hover{
     background-color: white;
-    transition: all ease 0.5s;
 }
+
 .skill-box:hover span{
     color: rgb(0, 57, 65);
 }
@@ -207,4 +217,54 @@ padding: 30px 0;
     width: 200px;
     border-radius: 10px;
 
+}
+.border-box{
+    position: absolute;
+    inset: 15px;
+    width: 280px;
+    height: 480px;
+    z-index: 99;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    background-color: white;
+ }
+.border-animation {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 100%;
+    animation: spin 3s linear infinite;
+    transition: all ease-in-out 0.3s ;
+    background: conic-gradient(from 0deg,green, yellow,red, green)    ;
+    transform-origin: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.border-box-outer{
+   position: relative;
+    width: 300px;
+    height: 500px;
+    margin: auto;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    /* border: 2px solid rgb(0, 57, 65); */
+    box-shadow: 0 0 15px rgba(255,255, 255, 0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: all ease-in-out 0.3s;
+    overflow: hidden;
 }
